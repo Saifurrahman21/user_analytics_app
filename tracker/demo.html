@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Demo Page</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 700px;
+        margin: 50px auto;
+        padding: 20px;
+        text-align: center;
+      }
+      button {
+        padding: 12px 24px;
+        margin: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        border: none;
+        border-radius: 6px;
+        background-color: #4f46e5;
+        color: white;
+      }
+      button:hover {
+        background-color: #4338ca;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Demo Page</h1>
+    <p>Click anywhere to generate click events</p>
+
+    <button onclick="alert('clicked 1')">Click Me 1</button>
+    <button onclick="alert('clicked 2')">Click Me 2</button>
+
+    <div class="box">
+      <p>Click anywhere in this page to generate click events</p>
+    </div>
+
+    <script src="../tracker/tracker.js"></script>
+  </body>
+</html>
