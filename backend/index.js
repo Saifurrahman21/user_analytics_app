@@ -18,6 +18,9 @@ app.use(
 let port = process.env.PORT || 8000;
 
 app.use("/api/event", eventRouter);
+app.get("/", (req, res) => {
+    res.send("User Analytics Backend is Running 🚀");
+});
 
 app.listen(port, () => {
   connectDb();
